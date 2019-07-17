@@ -1,6 +1,6 @@
 Objects info
 
 ---
-class Monomial<br>
-class Polynomial<br>
-class PolynomialSet<br>
+[class Monomial](https://github.com/cdraugr/GroebnerBasis/wiki/class-Monomial)
+[class Polynomial](https://github.com/cdraugr/GroebnerBasis/wiki/class-Polynomial)
+[class PolynomialOrder](https://github.com/cdraugr/GroebnerBasis/wiki/class-PolynomialSet)
