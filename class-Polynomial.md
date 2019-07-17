@@ -1,6 +1,6 @@
 ##### There are instructions/comments to some functions and class Polynomial:
 ---
-Despite the fact that `Polynomial` is template class you can compare for equality, add, multiply and subtract it with `Monomial`.
+Despite the fact that `Polynomial` is a template class you can compare for equality, add, multiply and subtract it with `Monomial`.
 
 ---
 `const Monomial& LeadMonom(int32_t index = 1) const;`<br>
@@ -10,7 +10,7 @@ Returns `index` Monomial sorted by `Comparator`. "Numeration" starts from one.
 
 ---
 `bool ReductionBy(const Polynomial& other) noexcept;`<br>
-Makes one reduction by `other` if it possible. Returns true if reduction was, else false. Change `*this` Polynomial.
+Makes one reduction by `other` if it is possible. Returns true if the reduction was, else false. Change `*this` Polynomial.
 
 ---
 `friend Polynomial SPolynomial(const Polynomial& ltf, const Polynomial& rht) noexcept;`<br>
