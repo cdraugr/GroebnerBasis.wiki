@@ -10,7 +10,7 @@ Returns `index` Monomial sorted by `Comparator`. "Numeration" starts from one.
 
 ---
 `bool ReductionBy(const Polynomial& other) noexcept;`<br>
-Makes one reduction by `other` if it is possible. Returns true if the reduction was, else false. Change `*this` Polynomial.
+Makes one reduction by `other` if it is possible. Returns `true` if the reduction was, else `false`. Change `*this` Polynomial.
 
 ---
 `friend Polynomial SPolynomial(const Polynomial& ltf, const Polynomial& rht) noexcept;`<br>
