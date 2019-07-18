@@ -1,4 +1,4 @@
-Any info about installing and using you can find on `README.md` file.
+Any info about installing and using you can find on [`README.md`](https://github.com/cdraugr/GroebnerBasis/blob/master/README.md) file.
 
 ---
 #### Classes info:
