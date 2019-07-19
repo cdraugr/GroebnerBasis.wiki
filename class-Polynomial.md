@@ -4,7 +4,7 @@ Despite the fact that `Polynomial` is a template class you can compare for equal
 
 ---
 `const Monomial& LeadMonom(int32_t index = 1) const;`<br>
-Error if index is invalid (> MonomialSet().size() || <= 0).
+Error if index is invalid (`index <= 0 || index > MonomialSet().size()`).
 
 Returns `index` Monomial sorted by `Comparator`. "Numeration" starts from one.
 
