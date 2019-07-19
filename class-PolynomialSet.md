@@ -1,7 +1,7 @@
 ##### There are instructions/comments to some functions and class PolynomialSet:
 ---
 `bool OneReductionByMe(Polynomial<Comp>&) const noexcept;`<br>
-Makes one reduction by current set (starts from greatest in `Lex-Coef Compare`) if it's possible. Returns `true` if any reduction was, else `false`. 
+Makes one reduction by current set (starts from lowest in `Lex-Coef Compare`) if it's possible. Returns `true` if any reduction was, else `false`. 
 
 ---
 `bool ReductionToResByMe(Polynomial<Comp>& poly) const noexcept;`<br>
