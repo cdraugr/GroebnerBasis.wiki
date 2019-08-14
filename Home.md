@@ -9,6 +9,8 @@ class Monomial
 
 class Term
 
+class TermOrder
+
 class Polynomial
 
 class PolynomialSet
