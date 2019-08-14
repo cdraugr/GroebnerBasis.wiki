@@ -1,11 +1,11 @@
 ### Gröbner Lib Wiki Home Page
 
 ---
-Using's
+[Using's](https://github.com/cdraugr/GroebnerBasis/wiki/Usings)
 
-class Rational
+[class Rationa](https://github.com/cdraugr/GroebnerBasis/wiki/class-Rational)
 
-class Modular
+[class Modular](https://github.com/cdraugr/GroebnerBasis/wiki/class-Modular)
 
 class Monomial
 
