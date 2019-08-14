@@ -7,4 +7,4 @@ using u64 = uint64_t;
 
 using std::pow;  // I use it for making Term<i32> and others basic types.
 ```
-Currently only `std` has `std::pow`, so no problems here I hope.
+Currently only `std` has `pow`, so no problems here I hope.
